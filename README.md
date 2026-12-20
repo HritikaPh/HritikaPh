@@ -1,9 +1,7 @@
-<h1 align="center">Hey there! 👋</h1>
+<h1 align="center">Hi, I'm Hritika 👋</h1>
 <h3 align="center">
-  ## Hi, I'm Hritika 👋
-  
-  I'm a Software Development Engineer at Amazon, on the Amazon Family team in Pune. I work across the stack: Java microservices, React web and React Native, with AWS infrastructure defined
-  in CDK.
+
+  I'm a Software Development Engineer at Amazon, on the Amazon Family team in Pune. I work across the stack: Java microservices, React web and React Native, with AWS infrastructure defined in CDK.
   
   ### What I do
   - **Build features end to end.** Family invitations, wallet sharing and profile migration, from the Java backend through shared libraries to web and mobile.
