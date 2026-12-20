@@ -1,16 +1,22 @@
 <h1 align="center">Hey there! 👋</h1>
 <h3 align="center">
-I'm Hritika Phapale, a final year student at Pune Institute of Computer Technology (PICT), passionate about software engineering and always eager to learn and grow in the field.
+  ## Hi, I'm Hritika 👋
+  
+  I'm a Software Development Engineer at Amazon, on the Amazon Family team in Pune. I work across the stack: Java microservices, React web and React Native, with AWS infrastructure defined
+  in CDK.
+  
+  ### What I do
+  - **Build features end to end.** Family invitations, wallet sharing and profile migration, from the Java backend through shared libraries to web and mobile.
+  - **Launch in new marketplaces.** I add region routing, eligibility checks and per-marketplace configuration, and I debug what breaks along the way.
+  - **Roll out safely.** I use weblabs, metrics and alarms, so each change is measured before it is dialed up.
+  - **Own reliability.** I'm on-call for the services I build, and I handle alarms and investigate with CloudWatch Logs.
+  - **Lead upgrades.** I led the React Native V8 upgrade of an app used by most customers.
+  
+  Before Amazon, I led the frontend team on a video-based Learning Management System. The research behind it was published at SmartCom 2025 (Springer).
+  
+  **Tech:** Java · JavaScript · React · React Native · AWS (CloudWatch, SQS, CDK) · PostgreSQL
+  
 
-During my journey at PICT, I've delved into various technical domains, including web development, mobile application development, and UI/UX design. I've worked on exciting projects like "RENEGAN," a user-friendly police app 🚓, "PICTURE PICASSO," a client-side image converter 🎨, and "RECIPE FINDER," a platform for exploring diverse cuisines 🍲.
-
-I'm proficient in languages like C++, Java, and JavaScript, with experience in frameworks like Django and Flutter. My technical toolkit includes data structures and algorithms, MySQL, Git, and GitHub, among others. I excel at problem-solving, project coordination, and effective documentation 🛠️.
-
-Beyond academics, I've taken on leadership roles, teaching HTML, CSS, and JavaScript to fellow students and coordinating projects during major tech events 🎓. Additionally, I've earned recognition like winning at Impetus and Concepts 2024 🏆 and reaching the finals in the Rajasthan Police Hackathon 1.0 🚀.
-
-My passion for learning extends beyond the classroom. I actively participate in competitive programming platforms like Codeforces and LeetCode, constantly seeking opportunities to improve and innovate 💡.
-
-I'm excited about the opportunity to contribute my skills and enthusiasm to the world of software engineering. Feel free to reach out, and let's collaborate on exciting projects together! 🌟
 </h3>
 
 ---
